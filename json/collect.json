@@ -1527,6 +1527,18 @@
       "nome": "致知榜单",
       "jianjie": "大模型私有基准月度榜单。",
       "GitHub": "https://github.com/llm2014/llm_benchmark"
+    },
+    {
+      "href": "https://www.stylekit.top/zh",
+      "img": "./image/www.stylekit.top.png",
+      "nome": "StyleKit",
+      "jianjie": "AI 前端设计风格与提示词。"
+    },
+    {
+      "href": "https://motionsites.ai/",
+      "img": "./image/motionsites.ai.png",
+      "nome": "MotionSites",
+      "jianjie": "AI 动效网站提示词灵感。"
     }
   ],
   "Game": [
