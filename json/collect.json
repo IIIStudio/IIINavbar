@@ -1539,6 +1539,12 @@
       "img": "./image/motionsites.ai.png",
       "nome": "MotionSites",
       "jianjie": "AI 动效网站提示词灵感。"
+    },
+    {
+      "href": "https://makeitclang.com/",
+      "img": "./image/makeitclang.com.svg",
+      "nome": "CLANG! 哐当！",
+      "jianjie": "废土机械风 FPS 拆机试炼场。"
     }
   ],
   "Game": [
